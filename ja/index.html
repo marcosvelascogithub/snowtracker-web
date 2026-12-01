@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SnowTracker · すべての滑走を記録</title>
-<meta name="description" content="SnowTrackerは、iPhoneとApple Watchでスキーの一日を記録します：速度、標高差、地図上のすべての滑走、心拍数、一日のルート再生、2日間の比較、シーズン全体。アカウント不要、広告なし。データはiPhoneに保存されます。">
+<meta name="description" content="SnowTrackerは、iPhoneとApple Watchでスキーの一日を記録します：速度、標高差、地図上のすべての滑走、心拍数、一日のルート再生、2日間の比較、地図上の友達、シーズン全体。アカウント不要、広告なし。データはiPhoneに保存されます。">
 <meta property="og:title" content="SnowTracker · すべての滑走を記録">
 <meta property="og:description" content="スキーの一日の速度、標高差、すべての滑走を、iPhoneとApple Watchで。">
 <meta property="og:image" content="https://marcosvelascogithub.github.io/snowtracker-web/img/cabecera.jpg">
@@ -340,7 +340,7 @@
 <section class="cuenta" aria-labelledby="titulo-cuenta">
   <div class="envoltura">
     <div class="texto aparece">
-      <span class="antetitulo">新機能 · 開始時</span>
+      <span class="antetitulo">開始時</span>
       <h2 id="titulo-cuenta">準備。<span>3、2、1…</span></h2>
       <p>「開始」をタップすると全画面のカウントダウンが始まり、iPhoneをしまって手袋をはめる時間ができます。セッションは0:00:00から始まり、1秒も早まりません。</p>
       <ul>
@@ -393,6 +393,17 @@
       <div class="telefono"><img src="../img/ja/15-actividad-en-vivo.jpg" alt="SnowTrackerのライブアクティビティを表示したロック画面：滑走11、標高差≈4,230 m、時間2:26:26、滑走11本、最高速度79 km/h、心拍数142 bpm、874 kcal、一時停止ボタン" loading="lazy"></div>
     </div>
   </section>
+
+  <section class="funcion">
+    <div class="texto">
+      <span class="antetitulo">新機能 · グループ</span>
+      <h2>友達の居場所が、 <span>地図でわかる。</span></h2>
+      <p>グループを作成し、友達一人ひとりをリンクまたはQRコードで招待します。滑っている間は、共有しているメンバーが地図に表示され、どのコースやリフトにいるか、自分よりどれだけ高いか低いか、位置がいつ更新されたかがわかります。共有されるのは最新の位置だけで、暗号化され、「共有」をタップしたときだけです。アプリを持っていない人には「フォロー用リンク」を送れば、記録中はブラウザでフォローできます。</p>
+    </div>
+    <div class="telefonos">
+      <div class="telefono"><img src="../img/ja/20-grupo-mapa.jpg" alt="Baqueira Beretのグループの地図：GuineuにいるAnaは自分より高い位置、Vista RudaのMartaとSoleiのSaraは低い位置、LuisとPabloは同じリフト、下にメンバーのリスト" loading="lazy"></div>
+    </div>
+  </section>
 </div>
 
 <section class="seccion">
@@ -414,13 +425,24 @@
 <div class="envoltura">
   <section class="funcion">
     <div class="texto">
+      <span class="antetitulo">今日のグループ</span>
+      <h2>今日いちばん <span>滑ったのは誰？</span></h2>
+      <p>セッションを終えると、今日グループと共有していれば、まずその日の表彰台が表示されます。標高差、距離、滑走数、最高速度で誰がトップかがわかり、自分も必ずリストに入ります。毎日の結果は「履歴」に残り、グループでの順位も確認できます。</p>
+    </div>
+    <div class="telefonos">
+      <div class="telefono"><img src="../img/ja/21-grupo-podio.jpg" alt="セッション終了時の今日のグループ：標高差の表彰台で1位はLuis、2位は自分、3位はMarta、その下にPabloとSara" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="funcion">
+    <div class="texto">
       <span class="antetitulo">概要</span>
       <h2>一日のすべてを、 <span>ひと目で。</span></h2>
       <p>最高速度と平均速度、標高差、滑走とリフトの距離、速度と通ったコース付きの各滑走、色で見る一日の難易度、標高プロファイル。滑走は番号順または速度順に並べ替えられます。</p>
     </div>
     <div class="telefonos">
       <div class="telefono"><img src="../img/ja/03-resumen.jpg" alt="2月14日の概要と一日の計測値" loading="lazy"></div>
-      <div class="telefono"><img src="../img/ja/04a-perfil.jpg" alt="各滑走のコースを示した滑走の一覧と標高プロファイル" loading="lazy"></div>
+      <div class="telefono"><img src="../img/ja/04a-perfil.jpg" alt="その日に乗ったリフトと各リフトの乗車回数、標高プロファイル" loading="lazy"></div>
     </div>
   </section>
 
@@ -454,7 +476,7 @@
 <div class="envoltura">
   <section class="funcion">
     <div class="texto">
-      <span class="antetitulo">新機能 · ルートをもう一度再生</span>
+      <span class="antetitulo">ルートをもう一度再生</span>
       <h2>すべての滑走を<span>もう一度。</span></h2>
       <p>一日を地図上で最大240倍速で再生し、カメラがマーカーを追いかけます。標高プロファイルは地図と連動し、ドラッグすると好きな時点に移動できます。滑走から滑走へジャンプして、各地点の速度、標高、時刻、心拍数を確認できます。</p>
     </div>
@@ -472,7 +494,7 @@
 <section class="duelo" id="comparador" aria-labelledby="titulo-comparador">
   <div class="envoltura">
     <div class="cabeza aparece">
-      <span class="antetitulo">新機能 · 2日間を比較</span>
+      <span class="antetitulo">2日間を比較</span>
       <h2 id="titulo-comparador"><span class="a">2日を選んで</span><span class="b">並べて比べましょう。</span></h2>
       <p>履歴から、同じスキー場の日や別のシーズンの日を2日選んで並べて比べられます。どちらの日に多く滑ったか、どちらが速かったか、その差はどれくらいか。各数値で勝った日がわかり、横に差が、参考としてシーズン平均が表示されます。</p>
     </div>
@@ -597,7 +619,7 @@
   <section class="privacidad">
     <span class="antetitulo">プライバシー</span>
     <h2 style="font-size: clamp(30px, 4vw, 42px); margin: 10px 0 14px;">あなたのデータは、 <span style="color: var(--cian)">あなたのiPhoneに。</span></h2>
-    <p class="secundario" style="max-width: 50ch; margin: 0 auto;">SnowTrackerにはアカウントも独自のサーバもありません。セッションはデバイスに保存され、ほかの人が見ることはありません。</p>
+    <p class="secundario" style="max-width: 50ch; margin: 0 auto;">SnowTrackerにはアカウントも独自のサーバもありません。セッションはデバイスに保存され、iCloudを使っていればiCloudにも保存されます。ほかの人が見ることはありません。グループと共有すると、位置と今日の記録は暗号化され、メンバーだけが見られます。フォロー用リンクなら、リンクを持つ人だけです。</p>
     <div class="sellos"><span>アカウント不要</span><span>広告なし</span><span>分析なし</span><span>トラッキングなし</span></div>
     <p style="margin-top: 24px;"><a href="../en/privacy/" hreflang="en">プライバシーポリシーを読む（英語）</a></p>
   </section>
