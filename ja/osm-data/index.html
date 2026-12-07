@@ -31,7 +31,7 @@
 
 <h2>データをダウンロード</h2>
 <p>アプリに含まれているものと同じファイルを無料で：</p>
-<p><a href="../../datos-osm/pistes.bin" download><strong>pistes.bin</strong></a> <span class="secundario">· 6.6 MB · アルペンスキーのコースとリフト</span></p>
+<p><a href="../../datos-osm/pistes.bin" download><strong>pistes.bin</strong></a> <span class="secundario">· 7.5 MB · アルペンスキーのコースとリフト</span></p>
 <p><a href="../../datos-osm/pistes-index.json" download><strong>pistes-index.json</strong></a> <span class="secundario">· 0.4 MB · pistes.binの7,084ゾーンの索引</span></p>
 <p><a href="../../datos-osm/resorts.json" download><strong>resorts.json</strong></a> <span class="secundario">· 1.0 MB · 3,322か所のスキー場</span></p>
 
@@ -40,7 +40,7 @@
 
 <h2>形式</h2>
 <p><strong>pistes-index.json：</strong> <code>extract</code> は抽出日。 <code>zones</code> の各要素は <code>[最小緯度, 最小経度, 最大緯度, 最大経度, オフセット, 長さ]</code>：ゾーンを囲む矩形と、pistes.bin内のブロックの位置（バイト単位）。</p>
-<p><strong>pistes.bin：</strong> ゾーンのブロックを順に並べたもの。各ブロックはxzで圧縮したGeoJSON（<code>FeatureCollection</code> 、 <code>LineString</code>）です。各コースには <code>piste:type</code> と、あれば <code>piste:difficulty</code> と <code>name</code> （その <code>name</code> 、なければ <code>piste:name</code>）があり、各リフトには <code>aerialway</code>があります。値はOpenStreetMapのものです。</p>
+<p><strong>pistes.bin：</strong> ゾーンのブロックを順に並べたもの。各ブロックはxzで圧縮したGeoJSON（<code>FeatureCollection</code> 、 <code>LineString</code>）です。各コースには <code>piste:type</code> と、あれば <code>piste:difficulty</code> と <code>name</code> （その <code>name</code> 、なければ <code>piste:name</code>）があり、各リフトには <code>aerialway</code>があります。値はOpenStreetMapのものです。 リフトには、OpenStreetMap に有効な値がある場合 <code>occupancy</code>（定員）と <code>duration</code>（分）、さらに <code>ele:bottom</code> と <code>ele:top</code>（山麓駅と山頂駅の標高、メートル）が付くことがあります。<code>reverse</code> = 1 は OpenStreetMap で逆向きに描かれたリフトやコースを示します。<code>steep</code>（と難易度）を持つ線は、50 m で 40% 以上の斜度があるコースの区間です。標高、向き、急斜面は Terrain Tiles（AWS）の地形データから計算しています。ヨーロッパでは EU-DEM を含みます。</p>
 <p><strong>resorts.json：</strong> <code>extract</code> は抽出日。 <code>resorts</code> の各要素は <code>[名前, name:es, name:en, name:de, name:fr, name:it, name:nl, name:pl, name:cs, name:sv, name:da, name:ru, name:ja, name:pt, 同じ順序の13言語での国名, 最小緯度, 最小経度, 最大緯度, 最大経度]</code>：OpenStreetMapでのスキー場の名前、あればアプリの各言語での名前、コースとリフトを囲む矩形。</p>
 
 <footer><a href="../../en/privacy/" hreflang="en">プライバシー</a> · <a href="../support/">サポート</a> · <a href="../">SnowTracker</a> · <a href="../../datos-osm/" hreflang="es" lang="es">Español</a> · <a href="../../en/osm-data/" hreflang="en" lang="en">English</a> · <a href="../../de/osm-daten/" hreflang="de" lang="de">Deutsch</a> · <a href="../../fr/donnees-osm/" hreflang="fr" lang="fr">Français</a> · <a href="../../it/dati-osm/" hreflang="it" lang="it">Italiano</a> · <a href="../../nl/osm-gegevens/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../pl/dane-osm/" hreflang="pl" lang="pl">Polski</a> · <a href="../../cs/data-osm/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../sv/osm-data/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../da/osm-data/" hreflang="da" lang="da">Dansk</a> · <a href="../../ru/osm-data/" hreflang="ru" lang="ru">Русский</a> · <a href="../../pt/dados-osm/" hreflang="pt-PT" lang="pt-PT">Português</a></footer>
