@@ -2,7 +2,8 @@
 """Imágenes de las 13 portadas a partir de las capturas en bruto del iPhone de 6,3" de la app
 (AppStoreScreenshotsUITests: <bruto>/<idioma>/iphone-6.3/<nombre>.png, 1206 × 2622).
 
-Uso: /usr/bin/python3 scripts/imagenes-portada.py <bruto> [<idioma>…]
+Uso: /usr/bin/python3 scripts/imagenes-portada.py <bruto> [--solo=<nombre>,<nombre>…] [<idioma>…]
+Con --solo, solo esas imágenes (las demás de img/ no se tocan).
 Deja img/<nombre>.jpg (español) e img/<carpeta>/<nombre>.jpg (pt-PT va en img/pt/), a 660 px de ancho,
 JPEG de calidad 85. Un idioma al que le falte alguna captura se salta y se dice cuál falta."""
 import sys
@@ -26,19 +27,24 @@ def destino(idioma):
 
 def main():
     bruto = Path(sys.argv[1])
-    for idioma in sys.argv[2:] or IDIOMAS:
+    resto = sys.argv[2:]
+    nombres = NOMBRES
+    if resto and resto[0].startswith("--solo="):
+        nombres = resto.pop(0).removeprefix("--solo=").split(",")
+        assert all(n in NOMBRES for n in nombres), nombres
+    for idioma in resto or IDIOMAS:
         origen = bruto / idioma / "iphone-6.3"
-        faltan = [n for n in NOMBRES if not (origen / f"{n}.png").exists()]
+        faltan = [n for n in nombres if not (origen / f"{n}.png").exists()]
         if faltan:
             print(idioma, "SE SALTA, faltan:", " ".join(faltan))
             continue
         d = destino(idioma)
         d.mkdir(parents=True, exist_ok=True)
-        for n in NOMBRES:
+        for n in nombres:
             im = Image.open(origen / f"{n}.png").convert("RGB")
             alto = im.height * ANCHO // im.width
             im.resize((ANCHO, alto), Image.LANCZOS).save(d / f"{n}.jpg", quality=85, optimize=True)
-        print(idioma, len(NOMBRES), "imágenes en", d.relative_to(RAIZ))
+        print(idioma, len(nombres), "imágenes en", d.relative_to(RAIZ))
 
 
 if __name__ == "__main__":
